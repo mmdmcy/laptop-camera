@@ -1,0 +1,30 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.codex/
+.claude/
+private/
+docs/private/
+
+# Runtime output
+*.log
+*.sqlite
+*.sqlite3
+*.db
+state/
+uploads/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep local operating instructions out of GitHub-bound source repos
+AGENTS.md
